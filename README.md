@@ -1,6 +1,6 @@
-# 🛒 E-Commerce Customer & Revenue Analytics Platform
+# 📊 Ecommerce Analytics Dashboard
 
-> A production-quality, end-to-end data analytics project demonstrating the full skill set of a professional Data Analyst — from raw data cleaning through to customer segmentation, forecasting, SQL analytics, and Power BI-ready dashboards.
+> A full-stack data analytics dashboard built to analyze e-commerce transactions — covering data cleaning, customer segmentation, revenue forecasting, SQL analytics, and Power BI-ready reporting.
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://python.org)
 [![Pandas](https://img.shields.io/badge/Pandas-2.0+-green?logo=pandas)](https://pandas.pydata.org)
@@ -10,14 +10,22 @@
 
 ---
 
+## 👨‍💻 Author
+
+**Lingadhar Reddy Polimera**
+GitHub: [@lingu2004](https://github.com/lingu2004)
+
+---
+
 ## 📋 Table of Contents
 
-- [Project Overview](#project-overview)
-- [Architecture](#architecture)
+- [About the Project](#about-the-project)
+- [Key Results](#key-results)
+- [Project Architecture](#project-architecture)
 - [Features](#features)
 - [Project Structure](#project-structure)
 - [Installation](#installation)
-- [Usage](#usage)
+- [How to Run](#how-to-run)
 - [Notebooks](#notebooks)
 - [SQL Analytics](#sql-analytics)
 - [KPI Metrics](#kpi-metrics)
@@ -25,41 +33,44 @@
 - [Forecasting](#forecasting)
 - [Dashboard](#dashboard)
 - [Screenshots](#screenshots)
-- [Future Improvements](#future-improvements)
+- [Future Scope](#future-scope)
 
 ---
 
-## 🎯 Project Overview
+## 📌 About the Project
 
-This platform analyses e-commerce transaction data to deliver:
+The **Ecommerce Analytics Dashboard** is an end-to-end data analytics project that processes raw e-commerce transaction data and turns it into meaningful business insights.
 
-| Analysis | Output |
-|----------|--------|
+| Module | Output |
+|--------|--------|
 | Data Cleaning | Cleaned CSV + quality report |
 | Exploratory Analysis | 7 professional charts |
 | KPI Tracking | 8 business metrics (JSON + CSV) |
 | Customer Segmentation | 5-group RFM analysis |
 | Revenue Forecasting | 6-month ahead prediction |
-| SQL Analytics | 10 optimised queries |
+| SQL Analytics | 10 optimized queries |
 | Power BI Dashboard | Ready-to-import CSV |
 | Business Report | Auto-generated Markdown report |
 
-**Dataset:** Synthetic 10,000-row e-commerce dataset modelled after the UCI Online Retail dataset, with realistic dirty data injected for cleaning demonstration.
+**Dataset:** Synthetic 10,000-row e-commerce dataset modeled after the UCI Online Retail dataset, with realistic dirty data for cleaning demonstration.
 
 ---
-## Key Results
 
-* Processed 10,300 raw e-commerce transactions
-* Cleaned and validated 8,455 records after removing duplicates and invalid data
-* Generated £598,799.86 in analyzed revenue
-* Identified 1,499 unique customers
-* Achieved 94.17% customer retention rate
-* Achieved 97.93% repeat purchase rate
-* Segmented customers into 5 RFM categories
-* Built a revenue forecasting model with R² = 0.84
-* Generated 11 analytical visualizations and dashboard-ready datasets
+## 🏆 Key Results
 
-## 🏗️ Architecture
+- Processed **10,300** raw e-commerce transactions
+- Cleaned and validated **8,455** records after removing duplicates and invalid entries
+- Analyzed total revenue of **£598,799.86**
+- Identified **1,499** unique customers
+- Achieved **94.17%** customer retention rate
+- Achieved **97.93%** repeat purchase rate
+- Segmented customers into **5 RFM categories**
+- Built a revenue forecasting model with **R² = 0.84**
+- Generated **11** analytical visualizations and dashboard-ready datasets
+
+---
+
+## 🏗️ Project Architecture
 
 ```
 Raw CSV Data
@@ -90,7 +101,7 @@ Raw CSV Data
           │
           ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                   FORECASTING MODULE                            │
+│                      FORECASTING MODULE                         │
 │  Linear Regression → MAE, MSE, R² → 6-Month Prediction         │
 └─────────────────────────────────────────────────────────────────┘
           │
@@ -105,13 +116,13 @@ Raw CSV Data
 
 ## ✨ Features
 
-- **🧹 Data Cleaning** — Handles nulls, duplicates, cancellations, negative quantities, invalid prices
+- **🧹 Data Cleaning** — Handles nulls, duplicates, cancellations, negative quantities, and invalid prices
 - **🔧 Feature Engineering** — Revenue, OrderYear/Month/Day, YearMonth, Customer Lifetime Revenue
 - **📊 7 EDA Charts** — Monthly trends, top products, country analysis, distributions, correlation heatmap
 - **📏 8 KPI Metrics** — Revenue, Orders, Customers, AOV, Retention Rate, Repeat Purchase Rate, Growth
-- **🧩 RFM Segmentation** — 5 customer groups with 4 visualisation charts
+- **🧩 RFM Segmentation** — 5 customer groups with 4 visualization charts
 - **🤖 ML Forecasting** — Linear Regression with seasonal features, MAE/MSE/R² evaluation
-- **🗄️ SQL Analytics** — 10 optimised queries across all business dimensions
+- **🗄️ SQL Analytics** — 10 optimized queries across all business dimensions
 - **📤 Power BI Export** — Structured CSV ready for immediate import
 - **📄 Business Report** — Auto-generated markdown report with real computed values
 - **🚀 One-Command Pipeline** — `python main.py` runs everything
@@ -121,7 +132,7 @@ Raw CSV Data
 ## 📁 Project Structure
 
 ```
-Ecommerce_Analytics_Platform/
+Ecommerce_Analytics_Dashboard/
 ├── data/
 │   ├── raw/
 │   │   └── ecommerce_data.csv          # Synthetic raw dataset (10K rows)
@@ -194,8 +205,8 @@ Ecommerce_Analytics_Platform/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/ecommerce-analytics-platform.git
-cd ecommerce-analytics-platform
+git clone https://github.com/lingu2004/ecommerce-analytics-dashboard.git
+cd ecommerce-analytics-dashboard
 
 # 2. Create virtual environment (recommended)
 python -m venv venv
@@ -208,44 +219,29 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Usage
+## 🚀 How to Run
 
-### Option 1: Run Full Pipeline (Recommended)
+### Option 1: Full Pipeline (Recommended)
 
 ```bash
-python3.11 main.py
+python main.py
 ```
 
-This single command executes all 8 pipeline steps and generates every output file.
+Runs all 8 pipeline steps and generates every output file automatically.
 
 **Expected runtime:** ~30–60 seconds
 
 ### Option 2: Run Individual Modules
 
 ```bash
-# Generate raw dataset
-python src/generate_data.py
-
-# Clean data
-python src/data_cleaning.py
-
-# Compute KPIs
-python src/kpi_analysis.py
-
-# Generate EDA charts
-python src/eda_visualizations.py
-
-# Run RFM segmentation
-python src/customer_segmentation.py
-
-# Run forecasting
-python src/forecasting.py
-
-# Build dashboard dataset
-python src/dashboard_data_generator.py
-
-# Generate business report
-python src/report_generator.py
+python src/generate_data.py          # Generate raw dataset
+python src/data_cleaning.py          # Clean data
+python src/kpi_analysis.py           # Compute KPIs
+python src/eda_visualizations.py     # Generate EDA charts
+python src/customer_segmentation.py  # Run RFM segmentation
+python src/forecasting.py            # Run forecasting
+python src/dashboard_data_generator.py  # Build dashboard dataset
+python src/report_generator.py       # Generate business report
 ```
 
 ### Option 3: Jupyter Notebooks
@@ -260,19 +256,19 @@ Run notebooks in order: `01` → `02` → `03` → `04` → `05`
 
 ## 📓 Notebooks
 
-| Notebook | Description | Key Output |
-|----------|-------------|------------|
-| `01_data_cleaning.ipynb` | Interactive cleaning walkthrough with before/after comparisons | Cleaned CSV |
+| Notebook | Description | Output |
+|----------|-------------|--------|
+| `01_data_cleaning.ipynb` | Interactive cleaning with before/after comparisons | Cleaned CSV |
 | `02_exploratory_analysis.ipynb` | 7 EDA charts with inline display | 7 PNG charts |
-| `03_customer_segmentation.ipynb` | RFM scoring and segment visualisations | RFM CSV + 4 charts |
+| `03_customer_segmentation.ipynb` | RFM scoring and segment visualizations | RFM CSV + 4 charts |
 | `04_forecasting.ipynb` | Model training, metrics, actual vs predicted | 2 forecast charts |
-| `05_business_insights.ipynb` | Full KPI dashboard, top customers/products, report generation | Business report |
+| `05_business_insights.ipynb` | Full KPI dashboard, top customers/products | Business report |
 
 ---
 
 ## 🗄️ SQL Analytics
 
-The `sql/analysis_queries.sql` file contains 10 optimised queries:
+The `sql/analysis_queries.sql` file contains 10 optimized queries:
 
 ```sql
 -- 1. Top 10 Customers by Lifetime Revenue
@@ -305,7 +301,7 @@ FROM rfm_segments GROUP BY Segment;
 | **Total Customers** | `COUNT(DISTINCT CustomerID)` |
 | **Average Order Value** | `Total Revenue / Total Orders` |
 | **Revenue per Customer** | `Total Revenue / Total Customers` |
-| **Repeat Purchase Rate** | `% customers with >1 order` |
+| **Repeat Purchase Rate** | `% customers with more than 1 order` |
 | **Customer Retention Rate** | `% H1 customers who also purchased in H2` |
 | **Monthly Growth Rate** | `Month-over-Month % change in revenue` |
 
@@ -348,7 +344,7 @@ The `dashboard/dashboard_dataset.csv` file is structured for Power BI:
 | `Value` | Numeric value |
 | `Category` | Revenue / Customer / Product / Geography / Forecast |
 
-**Import Steps:**
+**Power BI Import Steps:**
 1. Open Power BI Desktop
 2. Home → Get Data → Text/CSV → select `dashboard_dataset.csv`
 3. Use `Category` as a slicer to filter views
@@ -369,9 +365,10 @@ The `dashboard/dashboard_dataset.csv` file is structured for Power BI:
 
 ### Revenue Forecast
 ![Revenue Forecast](visualizations/revenue_forecast.png)
+
 ---
 
-## 🔮 Future Improvements
+## 🔮 Future Scope
 
 | Enhancement | Description |
 |-------------|-------------|
@@ -379,11 +376,10 @@ The `dashboard/dashboard_dataset.csv` file is structured for Power BI:
 | **ARIMA / Prophet** | Purpose-built time-series forecasting models |
 | **Real-time Dashboard** | Streamlit or Dash web app |
 | **Cohort Analysis** | Monthly customer cohort retention heatmaps |
-| **A/B Testing Framework** | Statistical testing for promotions |
+| **A/B Testing** | Statistical testing for promotions |
 | **Predictive CLV** | Pareto/NBD model for future customer value |
 | **Geographic Maps** | Choropleth maps with Plotly |
-| **Email Automation** | Automated segment-based campaign triggers |
-| **Docker** | Containerised deployment |
+| **Docker** | Containerized deployment |
 | **CI/CD** | GitHub Actions for automated testing |
 
 ---
@@ -394,4 +390,4 @@ MIT License — free to use, modify, and distribute with attribution.
 
 ---
 
-*Built with ❤️ using Python, Pandas, Scikit-learn, and SQLite*
+*Built with ❤️ by [Lingadhar Reddy Polimera](https://github.com/lingu2004) using Python, Pandas, Scikit-learn, and SQLite*
